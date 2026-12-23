@@ -5,26 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Formazione | Tiziano Mazzetti</title>
 <meta name="description" content="Corsi pratici su visori, realtà virtuale e intelligenza artificiale.">
-<meta name="theme-color" content="#131313">
+<meta name="theme-color" content="#0d0c0b">
 <link rel="canonical" href="https://tizianomazzetti.github.io/skills/formazione.html">
 <meta property="og:title" content="Formazione | Tiziano Mazzetti">
 <meta property="og:description" content="Corsi pratici su visori, realtà virtuale e intelligenza artificiale.">
 <meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
 <link rel="icon" href="../img/icona.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/boska-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../site.css">
+<script>try{if(localStorage.tema==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head>
 <body>
+<canvas id="sfondo" aria-hidden="true"></canvas>
 <header class="testata">
   <a class="nome" href="../index.html">T. Mazzetti</a>
   <nav aria-label="Sezioni">
     <a href="../index.html#lavori">Lavori</a>
     <a href="../index.html#traduzioni">Traduzioni</a>
     <a href="../index.html#contatti">Contatti</a>
+    <button class="tema" id="tema" type="button" aria-label="Tema chiaro" aria-pressed="false"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </nav>
 </header>
 <main>
-<section class="fascia giallo"><div class="dentro titolo">
+<section class="fascia"><div class="dentro titolo">
 <h1>Formazione</h1>
 <p>Insegno a usare visori e intelligenza artificiale. Si impara provando, anche partendo da zero.</p>
 </div></section>
@@ -33,7 +37,7 @@
 <article class="caso"><img src="../img/avatar-studio.webp" width="1100" height="538" alt="Il pannello in cui si caricano i documenti che l’avatar deve conoscere" loading="lazy"><div><h3>Costruire un avatar</h3><p>Ho studiato gli avatar AI per conto mio, poi ho iniziato a insegnare ad altri come farli: dalla voce ai documenti che devono conoscere.</p></div></article>
 <article class="caso senza"><div><h3>Dietro al banco</h3><p>In assistenza ho riparato computer e telefoni e consigliato acquisti. È stata una buona scuola per spiegare la tecnica senza parole difficili.</p></div></article>
 </div></section>
-<section class="fascia nero"><div class="dentro">
+<section class="fascia"><div class="dentro">
 <div class="attacco"><h2>Tre percorsi</h2></div>
 <ol class="due">
 <li><h3>Per chi parte da zero</h3><p>Internet, sicurezza e primi passi con l’AI generativa.</p></li>
@@ -50,12 +54,13 @@
 </div>
 <p class="strumenti">Uso Meta Quest, Spatial, avatar AI e modellazione 3D.</p>
 </div></section>
-<section class="fascia giallo contatti"><div class="dentro">
+<section class="fascia contatti"><div class="dentro">
 <h2>Parliamone</h2>
 <a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
 <nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="modellazione-3d.html">Modellazione 3D</a> <a href="ai-applications.html">Strumenti con l’AI</a></nav>
 </div></section>
 </main>
 <footer>Tiziano Mazzetti, Roma.</footer>
+<script src="../site.js"></script>
 </body>
 </html>

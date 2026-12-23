@@ -5,26 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Modellazione 3D | Tiziano Mazzetti</title>
 <meta name="description" content="Ambienti e oggetti 3D in Blender, ottimizzati per la realtà virtuale.">
-<meta name="theme-color" content="#131313">
+<meta name="theme-color" content="#0d0c0b">
 <link rel="canonical" href="https://tizianomazzetti.github.io/skills/modellazione-3d.html">
 <meta property="og:title" content="Modellazione 3D | Tiziano Mazzetti">
 <meta property="og:description" content="Ambienti e oggetti 3D in Blender, ottimizzati per la realtà virtuale.">
 <meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
 <link rel="icon" href="../img/icona.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/boska-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../site.css">
+<script>try{if(localStorage.tema==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head>
 <body>
+<canvas id="sfondo" aria-hidden="true"></canvas>
 <header class="testata">
   <a class="nome" href="../index.html">T. Mazzetti</a>
   <nav aria-label="Sezioni">
     <a href="../index.html#lavori">Lavori</a>
     <a href="../index.html#traduzioni">Traduzioni</a>
     <a href="../index.html#contatti">Contatti</a>
+    <button class="tema" id="tema" type="button" aria-label="Tema chiaro" aria-pressed="false"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </nav>
 </header>
 <main>
-<section class="fascia giallo"><div class="dentro titolo">
+<section class="fascia"><div class="dentro titolo">
 <h1>Modellazione 3D</h1>
 <p>Lavoro in Blender, dalla prima bozza al file finito. Modello soprattutto per la VR, dove ogni poligono di troppo si sente.</p>
 </div></section>
@@ -33,7 +37,7 @@
 <article class="caso"><img src="../img/lucca-comics.webp" width="1100" height="510" alt="L’hangar di Gundam, con un robot bianco e lo spazio all’esterno" loading="lazy"><div><h3>L’hangar di Gundam per Lucca Comics</h3><p>Un ambiente VR dedicato all’anime: l’hangar, i robot a grandezza naturale e il cielo a tema. È piaciuto, e mi hanno chiesto altre collaborazioni.</p></div></article>
 <article class="caso"><img class="intera" src="../img/sweethome3d.webp" width="800" height="533" alt="Piante di due piani di una casa in SweetHome3D" loading="lazy"><div><h3>Lezioni di SweetHome3D</h3><p>Ho insegnato a un nuovo studente a usare questo programma, simile a un CAD e open source, con sessioni su TeamViewer.</p><p>Alla fine ha completato un museo della musica, che abbiamo portato su Spatial e aperto ai visitatori.</p></div></article>
 </div></section>
-<section class="fascia nero"><div class="dentro">
+<section class="fascia"><div class="dentro">
 <div class="attacco"><h2>Come si lavora</h2></div>
 <ol class="due">
 <li><h3>La bozza</h3><p>Misure, limiti di poligoni e texture, aspetto generale.</p></li>
@@ -52,12 +56,13 @@
 </div>
 <p class="strumenti">Uso Blender (Cycles ed Eevee) e SweetHome3D.</p>
 </div></section>
-<section class="fascia giallo contatti"><div class="dentro">
+<section class="fascia contatti"><div class="dentro">
 <h2>Parliamone</h2>
 <a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
 <nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="ai-applications.html">Strumenti con l’AI</a> <a href="formazione.html">Formazione</a></nav>
 </div></section>
 </main>
 <footer>Tiziano Mazzetti, Roma.</footer>
+<script src="../site.js"></script>
 </body>
 </html>

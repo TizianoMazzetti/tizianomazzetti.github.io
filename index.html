@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tiziano Mazzetti</title>
 <meta name="description" content="Stanze in realtà virtuale, avatar che parlano e traduzioni italiane di videogiochi. I lavori di Tiziano Mazzetti, Roma.">
-<meta name="theme-color" content="#131313">
+<meta name="theme-color" content="#0d0c0b">
 <link rel="canonical" href="https://tizianomazzetti.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
@@ -15,10 +15,13 @@
 <meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icona.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/boska-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<script>try{if(localStorage.tema==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head>
 <body>
+<canvas id="sfondo" aria-hidden="true"></canvas>
 <a class="salta" href="#lavori">Vai ai lavori</a>
 
 <header class="testata">
@@ -27,20 +30,22 @@
     <a href="#lavori">Lavori</a>
     <a href="#traduzioni">Traduzioni</a>
     <a href="#contatti">Contatti</a>
+    <button class="tema" id="tema" type="button" aria-label="Tema chiaro" aria-pressed="false"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </nav>
 </header>
 
 <main>
 <section class="apertura" id="home">
   <div class="testo">
-    <h1>Tiziano Mazzetti</h1>
-    <p>Costruisco stanze in realtà virtuale e avatar con cui si può parlare. Per passione traduco in italiano giochi e mod che in italiano non c’erano.</p>
+    <h1>Tiziano <em>Mazzetti</em></h1>
+    <p class="ruolo">AI &amp; Web3 Consultant</p>
+    <p class="chi-e">Costruisco stanze in realtà virtuale e avatar con cui si può parlare. Per passione traduco in italiano giochi e mod che in italiano non c’erano.</p>
     <div class="bottoni">
       <a class="bottone pieno" href="#lavori">Guarda i lavori</a>
       <a class="bottone" href="#contatti">Scrivimi</a>
     </div>
   </div>
-  <div class="foto"><img src="img/tiziano.webp" width="900" height="1181" alt="Tiziano Mazzetti a braccia conserte, occhiali e maglione scuro" fetchpriority="high"></div>
+  <canvas id="cervello" aria-hidden="true"></canvas>
 </section>
 
 <section class="fascia" id="lavori">
@@ -80,7 +85,7 @@
   </div>
 </section>
 
-<section class="fascia nero" id="traduzioni">
+<section class="fascia" id="traduzioni">
   <div class="dentro">
     <div class="attacco">
       <h2>Traduzioni</h2>
@@ -156,7 +161,7 @@
   </div>
 </section>
 
-<section class="fascia giallo">
+<section class="fascia">
   <div class="dentro trailer">
     <div>
       <h2>Sto rifacendo il primo Fallout in 3D</h2>
@@ -183,6 +188,7 @@
 <section class="fascia" id="chi-sono" style="padding-top:0">
   <div class="dentro chi">
     <div>
+      <img class="ritratto" src="img/tiziano.webp" width="900" height="1181" alt="Tiziano Mazzetti a braccia conserte, occhiali e maglione scuro" loading="lazy">
       <h2>Prima stavo in cucina</h2>
       <p>Ho un diploma alberghiero e ho fatto l’aiuto cuoco fino al 2022. Lì ho imparato a lavorare in squadra e a tenere i tempi.</p>
       <p>Poi sono passato ai visori: ho girato l’Italia per insegnare a usarli ad aziende e clienti, e ho parlato in pubblico a eventi sull’informatica. Parlo italiano e un inglese avanzato.</p>
@@ -199,7 +205,7 @@
   </div>
 </section>
 
-<section class="fascia giallo contatti" id="contatti">
+<section class="fascia contatti" id="contatti">
   <div class="dentro">
     <h2>Scrivimi</h2>
     <p>Per un lavoro, una traduzione o un errore che hai trovato in gioco.</p>
@@ -213,25 +219,8 @@
 </section>
 </main>
 
-<footer>Tiziano Mazzetti, Roma. I giochi citati appartengono ai rispettivi proprietari.</footer>
+<footer>Tiziano Mazzetti, Roma. I giochi citati appartengono ai rispettivi proprietari. Il cervello 3D è ricavato da <a href="https://sketchfab.com/3d-models/brain-hologram-09d686a1a1f745cba6b2385d0c831214">Brain hologram</a> di oxterium.</footer>
 
-<script>
-document.querySelectorAll('[data-lingua]').forEach(function (b) {
-  b.addEventListener('click', function () {
-    document.querySelectorAll('[data-lingua]').forEach(function (x) {
-      x.setAttribute('aria-pressed', String(x === b));
-      document.getElementById('arena-' + x.dataset.lingua).hidden = x !== b;
-    });
-  });
-});
-document.getElementById('copia').addEventListener('click', function () {
-  var b = this, prima = b.textContent;
-  function dopo(t) { b.textContent = t; setTimeout(function () { b.textContent = prima; }, 1800); }
-  if (!navigator.clipboard) return dopo('Tieni premuto l’indirizzo per copiarlo');
-  navigator.clipboard.writeText('tizianomazzetti@gmail.com').then(
-    function () { dopo('Copiato'); },
-    function () { dopo('Tieni premuto l’indirizzo per copiarlo'); });
-});
-</script>
+<script src="site.js"></script>
 </body>
 </html>
