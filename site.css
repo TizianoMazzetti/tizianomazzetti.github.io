@@ -125,7 +125,7 @@ body::before {
   background: repeating-linear-gradient(rgba(0, 0, 0, .2) 0 1px, transparent 1px 3px), #031b1d;
   border-block: 1px solid var(--riga);
 }
-.giochi h2, .giochi h3, .giochi h4, .scritta { font-family: VT323, "Courier New", monospace; font-weight: 400; letter-spacing: 0; line-height: 1; margin: 0; }
+.giochi h2, .giochi h3, .giochi h4 { font-family: VT323, "Courier New", monospace; font-weight: 400; letter-spacing: 0; line-height: 1; margin: 0; }
 .giochi h2 { font-size: clamp(3rem, 8vw, 5.6rem); color: var(--turchese); }
 .giochi h3 { font-size: clamp(2rem, 4vw, 2.6rem); margin: clamp(44px, 6vw, 72px) 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--riga); color: var(--turchese); }
 .giochi h4 { font-size: 1.7rem; }
@@ -134,12 +134,12 @@ body::before {
 .scaffale.quattro { grid-template-columns: repeat(4, 1fr); }
 .scaffale.due-larghi { grid-template-columns: repeat(2, 1fr); }
 .scaffale li { position: relative; display: grid; gap: 8px; align-content: start; }
-.scaffale li > img, .scritta { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--riga); background: #021012; }
-.scritta { display: grid; place-items: center; font-size: clamp(2.2rem, 3.6vw, 3rem); color: var(--turchese); }
+.scaffale li > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--riga); background: #021012; }
+.scaffale.quattro li > img { aspect-ratio: 16 / 9; }
 .scaffale h4 { margin-top: 4px; }
 .scaffale h4 a { text-decoration: none; }
 .scaffale h4 a::after { content: ""; position: absolute; inset: 0; }
-.scaffale li:hover > img, .scaffale li:hover > .scritta { border-color: var(--turchese); }
+.scaffale li:hover > img { border-color: var(--turchese); }
 .giochi :focus-visible { outline-color: #fff; }
 .scaffale li:has(a:focus-visible) { outline: 3px solid #fff; outline-offset: 4px; }
 .scaffale p { font-size: .98rem; line-height: 1.5; color: var(--tenue); }
@@ -149,6 +149,8 @@ body::before {
 .arena .schermo img[hidden] { display: none; }
 .arena .spiega { display: grid; gap: 16px; justify-items: start; }
 .arena h4 { font-size: 2.2rem; }
+.arena h4 a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.arena h4 a:hover { color: var(--turchese); }
 .scelta { display: flex; }
 .scelta button { min-height: 48px; padding: 0 22px; background: none; color: var(--testo); border: 1px solid var(--riga); font: 1.35rem VT323, "Courier New", monospace; cursor: pointer; }
 .scelta button + button { border-left: 0; }
