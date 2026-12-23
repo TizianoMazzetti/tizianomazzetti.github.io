@@ -1,377 +1,64 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avatar AI | Tiziano Mazzetti</title>
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#0d0c0b">
-    <link rel="stylesheet" href="skill-page.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avatar AI | Tiziano Mazzetti</title>
+<meta name="description" content="Avatar che ascoltano e rispondono, per negozi, eventi e siti.">
+<meta name="theme-color" content="#131313">
+<link rel="canonical" href="https://tizianomazzetti.github.io/skills/avatar-ai.html">
+<meta property="og:title" content="Avatar AI | Tiziano Mazzetti">
+<meta property="og:description" content="Avatar che ascoltano e rispondono, per negozi, eventi e siti.">
+<meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
-    <canvas id="bg-particles"></canvas>
-    <!-- NUOVO: Enhanced Tech Network Decoration -->
-    <svg class="tech-network" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.9" />
-                <stop offset="50%" style="stop-color:#0096ff;stop-opacity:0.7" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.5" />
-            </linearGradient>
-            <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#0096ff;stop-opacity:0.8" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.6" />
-            </linearGradient>
-            <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-                <feMerge>
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-            </filter>
-            <filter id="glow-strong">
-                <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
-                <feMerge>
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-            </filter>
-        </defs>
-        
-        <g class="network-orbit">
-            <circle cx="300" cy="300" r="120" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6"/>
-            <circle cx="300" cy="300" r="90" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5"/>
-            <circle cx="300" cy="300" r="60" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4"/>
-            
-            <ellipse cx="300" cy="300" rx="120" ry="40" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="300" cy="300" rx="40" ry="120" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="300" cy="300" rx="100" ry="100" fill="none" stroke="url(#techGrad)" stroke-width="1.5" opacity="0.4" transform="rotate(45 300 300)"/>
-            
-            <circle class="network-node" cx="180" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="420" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="460" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="420" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="180" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="140" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="300" cy="140" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="300" cy="460" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            
-            <line x1="300" y1="300" x2="180" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="420" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="460" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="420" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="180" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="140" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="300" y2="140" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="300" y2="460" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-        </g>
-        
-        <g class="network-orbit" style="animation-direction: reverse;">
-            <circle cx="1620" cy="540" r="100" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6"/>
-            <circle cx="1620" cy="540" r="75" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5"/>
-            <circle cx="1620" cy="540" r="50" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4"/>
-            
-            <ellipse cx="1620" cy="540" rx="100" ry="35" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="1620" cy="540" rx="35" ry="100" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            
-            <circle class="network-node" cx="1520" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1720" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1760" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1720" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1520" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1480" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            
-            <line x1="1620" y1="540" x2="1520" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1720" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1760" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1720" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1520" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1480" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-        </g>
-    </svg>
-
-
-    <header>
-        <nav>
-            <a href="../index.html" class="logo">TM</a>
-            <a href="../index.html" class="back-link">
-                <svg class="ic ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Torna alla Home
-            </a>
-        </nav>
-    </header>
-
-
-    <section class="hero">
-        <div class="hero-content">
-            <svg class="hero-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#00d4ff"/>
-                        <stop offset="100%" style="stop-color:#0096ff"/>
-                    </linearGradient>
-                </defs>
-                <rect x="60" y="60" width="80" height="80" rx="10" fill="url(#heroGrad)"/>
-                <line x1="100" y1="60" x2="100" y2="40" stroke="#00d4ff" stroke-width="3"/>
-                <circle cx="100" cy="35" r="5" fill="#00d4ff"/>
-                <circle cx="80" cy="85" r="8" fill="#0a0e27"/>
-                <circle cx="120" cy="85" r="8" fill="#0a0e27"/>
-                <circle cx="82" cy="83" r="3" fill="#00d4ff"/>
-                <circle cx="122" cy="83" r="3" fill="#00d4ff"/>
-                <rect x="75" y="110" width="50" height="15" rx="3" fill="#0a0e27" opacity="0.6"/>
-                <line x1="85" y1="110" x2="85" y2="125" stroke="#00d4ff" stroke-width="2"/>
-                <line x1="95" y1="110" x2="95" y2="125" stroke="#00d4ff" stroke-width="2"/>
-                <line x1="105" y1="110" x2="105" y2="125" stroke="#00d4ff" stroke-width="2"/>
-                <line x1="115" y1="110" x2="115" y2="125" stroke="#00d4ff" stroke-width="2"/>
-                <rect x="70" y="145" width="60" height="40" rx="5" fill="url(#heroGrad)" opacity="0.8"/>
-            </svg>
-            <h1>Avatar AI</h1>
-            <p>Avatar intelligenti dotati di AI che parlano, ascoltano e interagiscono naturalmente con gli utenti. Porta l'esperienza conversazionale a un nuovo livello.</p>
-        </div>
-    </section>
-
-
-    <section id="services">
-        <h2 class="section-title">Cosa Offro</h2>
-        
-        <div class="services-grid">
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="35" r="20" fill="#00d4ff"/>
-                    <ellipse cx="50" cy="75" rx="25" ry="20" fill="#00d4ff" opacity="0.8"/>
-                    <path d="M 40 30 Q 45 35 50 30 Q 55 35 60 30" stroke="#0a0e27" stroke-width="2" fill="none"/>
-                </svg>
-                <h3>Avatar Conversazionali 2D & 3D</h3>
-                <p>Sviluppo di avatar realistici con animazioni facciali e labiali sincronizzate, capaci di rispondere in tempo reale alle domande degli utenti.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="30" fill="#00d4ff" opacity="0.3"/>
-                    <circle cx="50" cy="50" r="20" fill="#00d4ff" opacity="0.6"/>
-                    <circle cx="50" cy="50" r="10" fill="#00d4ff"/>
-                    <path d="M 30 40 L 20 30 M 70 40 L 80 30 M 70 60 L 80 70 M 30 60 L 20 70" stroke="#00d4ff" stroke-width="2"/>
-                </svg>
-                <h3>Integrazione AI Avanzata</h3>
-                <p>Collegamento con i migliori modelli di intelligenza artificiale (GPT, Claude, custom models) per conversazioni intelligenti e contestuali.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="30" width="40" height="40" rx="5" fill="#00d4ff" opacity="0.7"/>
-                    <circle cx="40" cy="45" r="4" fill="#0a0e27"/>
-                    <circle cx="60" cy="45" r="4" fill="#0a0e27"/>
-                    <path d="M 42 55 Q 50 60 58 55" stroke="#0a0e27" stroke-width="2" fill="none"/>
-                </svg>
-                <h3>Personalizzazione Completa</h3>
-                <p>Design personalizzato dell'aspetto, voce, personalità e stile comunicativo dell'avatar per rispecchiare perfettamente il brand.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="30" width="25" height="40" rx="3" fill="#00d4ff" opacity="0.6"/>
-                    <rect x="55" y="30" width="25" height="40" rx="3" fill="#00d4ff"/>
-                    <circle cx="32" cy="45" r="3" fill="#0a0e27"/>
-                    <circle cx="67" cy="45" r="3" fill="#0a0e27"/>
-                </svg>
-                <h3>Deployment Multi-Platform</h3>
-                <p>Distribuzione su web, app mobile e visori VR per raggiungere l'utenza ovunque si trovi.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="process">
-        <h2 class="section-title">Il Mio Processo di Lavoro</h2>
-        
-        <div class="process-timeline">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h3>Analisi e Consulenza</h3>
-                    <p>Studio approfondito delle esigenze, obiettivi di business e target audience. Definizione delle funzionalità dell'avatar e del tono di voce più adatto al brand.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h3>Design e Sviluppo</h3>
-                    <p>Creazione del modello 3D dell'avatar, animazioni e integrazione con i sistemi di AI. Personalizzazione della voce e della logica conversazionale.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h3>Testing e Ottimizzazione</h3>
-                    <p>Test approfonditi dell'avatar in scenari reali, raccolta feedback e ottimizzazione delle risposte AI.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <h3>Deployment e Supporto</h3>
-                    <p>Rilascio dell'avatar, formazione del team e supporto continuativo per aggiornamenti e miglioramenti.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="case-studies">
-        <h2 class="section-title">Progetti Realizzati</h2>
-        <p class="section-subtitle">Esempi concreti di avatar AI implementati con successo</p>
-        
-        <div class="case-studies">
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/avatar-ai/Avatar_San_Francesco.png" alt="Avatar San Francesco d'Assisi" />
-                </div>
-                <div class="case-content">
-                    <h3>Avatar Storico "San Francesco d'Assisi"</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Una comunità francescana cercava un'iniziativa digitale per coinvolgere giovani.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Avatar AI conversazionale, integrato con knowledge avanzata sulla storia di San Francesco d'Assisi per rispondere a domande e curiosità.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Realizzato un evento a tema in cui decine di ragazzi hanno interagito con l'avatar.</p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/avatar-ai/Tutor_Virtuale.png" alt="Tutor Virtuale E-Learning" />
-                </div>
-                <div class="case-content">
-                    <h3>Tutor Virtuale E-Learning</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Avatar sviluppato per un gruppo di studenti di cui facevo parte, avevamo bisogno di un tutor che rispondesse alle nostre domande sulla programmazione.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Avatar tutor personalizzato con capacità di spiegare concetti, rispondere a domande e adattarsi al livello conversazionale.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Abbiamo imparato le nozioni base di HTML e Python in 1 mese di pratica giornaliera, avendo l'avatar come docente virtuale.</p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/avatar-ai/Avatar_Senato.png" alt="Avatar Camera del Senato" />
-                </div>
-                <div class="case-content">
-                    <h3>Avatar guida per il sito della Camera del Senato</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>La Camera del Senato voleva un'esperienza innovativa per accogliere visitatori nel loro sito e rispondere a delle domande.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Avatar guida 3D, capace di fornire risposte basate sul contenuto del sito.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Prodotto consegnato al portavoce di un senatore che lo aveva richiesto, ricevuto alto indice di gradimento.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="technologies">
-        <h2 class="section-title">Tecnologie Utilizzate</h2>
-        <p class="section-subtitle">Stack tecnologico all'avanguardia per avatar AI performanti</p>
-        
-        <div class="tech-stack">
-            <span class="tech-badge">Blender 3D</span>
-            <span class="tech-badge">Unreal Engine SDK</span>
-            <span class="tech-badge">Ready Player Me</span>
-            <span class="tech-badge">OpenAI GPT</span>
-            <span class="tech-badge">Claude</span>
-            <span class="tech-badge">ElevenLabs Voice AI</span>
-            <span class="tech-badge">ConvAI</span>
-        </div>
-    </section>
-
-
-    <section id="faq">
-        <h2 class="section-title">Domande Frequenti</h2>
-        
-        <div class="faq-container">
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Quanto tempo ci vuole per creare un avatar AI?</h3>
-                <p>Il tempo varia in base alla complessità del progetto. Un avatar base può richiedere 2-3 settimane, mentre soluzioni più complesse possono richiedere 1-2 mesi. Durante la consulenza iniziale verrà definita una timeline precisa.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> L'avatar può parlare in più lingue?</h3>
-                <p>Assolutamente sì! Grazie all'integrazione con modelli AI multilingua, gli avatar possono comunicare in decine di lingue diverse, mantenendo naturalezza e comprensione del contesto in ciascuna lingua.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Posso aggiornare le conoscenze dell'avatar nel tempo?</h3>
-                <p>Certamente. Gli avatar sono progettati per essere facilmente aggiornabili. Puoi modificare la knowledge base, aggiungere nuove risposte e migliorare le capacità conversazionali in qualsiasi momento senza dover ricreare l'avatar da zero.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Gli avatar funzionano su dispositivi mobili?</h3>
-                <p>Sì, sviluppo avatar ottimizzati per diverse piattaforme, inclusi smartphone e tablet. La versione mobile può avere alcune ottimizzazioni per garantire il corretto funzionamento della conversazione.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Posso provare l'avatar prima dell'implementazione finale?</h3>
-                <p>Assolutamente! Durante la fase di sviluppo fornisco demo interattive e prototipi funzionanti per raccogliere feedback e fare modifiche. Il processo è collaborativo per garantire che il risultato finale corrisponda esattamente alle aspettative.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section>
-        <div class="cta-section">
-            <h2>Pronti a Creare il Vostro Avatar AI?</h2>
-            <p>Parliamo del vostro progetto e scopriamo come un avatar intelligente può trasformare l'esperienza utente!</p>
-            <div>
-                <a href="mailto:tizianomazzetti@gmail.com" data-email="tizianomazzetti@gmail.com" class="btn btn-primary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Richiedi Consulenza</a>
-            </div>
-        </div>
-    </section>
-
-
-    <footer>
-        <p>&copy; 2025 Tiziano Mazzetti - AI Consultant | <a href="../index.html" style="color: #00d4ff; text-decoration: none;">Torna alla Home</a></p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="skill-anim.js"></script>
-    <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
-    <script type="module" src="skill-particles.js"></script>
+<header class="testata">
+  <a class="nome" href="../index.html">T. Mazzetti</a>
+  <nav aria-label="Sezioni">
+    <a href="../index.html#lavori">Lavori</a>
+    <a href="../index.html#traduzioni">Traduzioni</a>
+    <a href="../index.html#contatti">Contatti</a>
+  </nav>
+</header>
+<main>
+<section class="fascia giallo"><div class="dentro titolo">
+<h1>Avatar AI</h1>
+<p>Personaggi che ascoltano, rispondono e sanno di cosa parlano. Decidiamo insieme aspetto, voce e carattere, poi li colleghiamo ai documenti che devono conoscere.</p>
+</div></section>
+<section class="fascia"><div class="dentro casi">
+<article class="caso"><img src="../img/klaus.webp" width="1100" height="510" alt="Klaus, l’avatar nell’ufficio del negozio" loading="lazy"><div><h3>Klaus, il commesso digitale</h3><p>Un negozio di informatica di Roma cercava qualcosa che fermasse i clienti e rispondesse alle domande semplici.</p><p>Klaus sta in un totem verticale con PC e webcam: riconosce parole ed espressioni e parla in tempo reale. La gente si ferma, ed era lo scopo.</p></div></article>
+<article class="caso"><img class="intera" src="../img/tutor.webp" width="670" height="767" alt="Il tutor virtuale, un uomo con occhiali in un’aula" loading="lazy"><div><h3>Il tutor di programmazione</h3><p>L’ho fatto per il gruppo di studenti di cui facevo parte: ci serviva qualcuno a cui chiedere le cose a qualsiasi ora.</p><p>Con un mese di pratica quotidiana abbiamo imparato le basi di HTML e Python avendo lui come docente.</p></div></article>
+<article class="caso senza"><div><h3>San Francesco d’Assisi</h3><p>Una comunità francescana voleva avvicinare i ragazzi. L’avatar conosce la storia di San Francesco e risponde alle domande: all’evento ci hanno parlato in decine.</p><small>Le immagini di questo lavoro sono riservate.</small></div></article>
+<article class="caso senza"><div><h3>La guida per il sito del Senato</h3><p>Una guida 3D che accoglie i visitatori e risponde usando i contenuti del sito. L’ho consegnata al portavoce del senatore che l’aveva richiesta.</p><small>Le immagini di questo lavoro sono riservate.</small></div></article>
+</div></section>
+<section class="fascia nero"><div class="dentro">
+<div class="attacco"><h2>Come si lavora</h2></div>
+<ol class="due">
+<li><h3>Ne parliamo</h3><p>A chi si rivolge, cosa deve sapere e con che tono deve parlare.</p></li>
+<li><h3>Lo costruisco</h3><p>Modello 3D, animazioni, voce e collegamento all’AI.</p></li>
+<li><h3>Lo proviamo</h3><p>Ti do una demo da usare, raccolgo le risposte sbagliate e le correggo.</p></li>
+<li><h3>Va in funzione</h3><p>Su web, telefono, totem o visore. Spiego a chi lo gestirà come aggiornarlo.</p></li>
+</ol>
+</div></section>
+<section class="fascia"><div class="dentro">
+<div class="attacco"><h2>Domande</h2></div>
+<div class="due">
+<div><h3>Quanto ci vuole?</h3><p>Due o tre settimane per un avatar semplice, uno o due mesi per uno più complesso.</p></div>
+<div><h3>Parla altre lingue?</h3><p>Sì, decine. I modelli che uso sono multilingua.</p></div>
+<div><h3>Posso cambiare quello che sa?</h3><p>Sì, in qualsiasi momento e senza rifare l’avatar.</p></div>
+<div><h3>Funziona sul telefono?</h3><p>Sì, con qualche semplificazione per tenere fluida la conversazione.</p></div>
+</div>
+<p class="strumenti">Uso Blender, Unreal Engine, Ready Player Me, ConvAI, ElevenLabs, GPT e Claude.</p>
+</div></section>
+<section class="fascia giallo contatti"><div class="dentro">
+<h2>Parliamone</h2>
+<a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
+<nav class="altrove" aria-label="Altre pagine"><a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="modellazione-3d.html">Modellazione 3D</a> <a href="ai-applications.html">Strumenti con l’AI</a> <a href="formazione.html">Formazione</a></nav>
+</div></section>
+</main>
+<footer>Tiziano Mazzetti, Roma.</footer>
 </body>
 </html>
-

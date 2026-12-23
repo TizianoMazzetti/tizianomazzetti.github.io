@@ -1,386 +1,63 @@
 <!DOCTYPE html>
 <html lang="it">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Practical Applications | Tiziano Mazzetti</title>
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#0d0c0b">
-    <link rel="stylesheet" href="skill-page.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strumenti con l’AI | Tiziano Mazzetti</title>
+<meta name="description" content="Chatbot, automazioni e piccole applicazioni con l’intelligenza artificiale.">
+<meta name="theme-color" content="#131313">
+<link rel="canonical" href="https://tizianomazzetti.github.io/skills/ai-applications.html">
+<meta property="og:title" content="Strumenti con l’AI | Tiziano Mazzetti">
+<meta property="og:description" content="Chatbot, automazioni e piccole applicazioni con l’intelligenza artificiale.">
+<meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
-
 <body>
-    <canvas id="bg-particles"></canvas>
-    <svg class="tech-network" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.9" />
-                <stop offset="50%" style="stop-color:#00d4ff;stop-opacity:0.7" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.5" />
-            </linearGradient>
-            <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.6" />
-            </linearGradient>
-            <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-            <filter id="glow-strong">
-                <feGaussianBlur stdDeviation="6" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-        </defs>
-
-        <g class="network-orbit">
-            <circle cx="300" cy="300" r="120" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="300" cy="300" r="90" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="300" cy="300" r="60" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-            <ellipse cx="300" cy="300" rx="120" ry="40" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="40" ry="120" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="100" ry="100" fill="none" stroke="url(#techGrad)" stroke-width="1.5"
-                opacity="0.4" transform="rotate(45 300 300)" />
-
-            <circle class="network-node" cx="180" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="460" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="180" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="140" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="140" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="460" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-            <line x1="300" y1="300" x2="180" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="460" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="180" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="140" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="140" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="460" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-
-        <g class="network-orbit" style="animation-direction: reverse;">
-            <circle cx="1620" cy="540" r="100" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="1620" cy="540" r="75" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="1620" cy="540" r="50" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-            <ellipse cx="1620" cy="540" rx="100" ry="35" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="1620" cy="540" rx="35" ry="100" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-
-            <circle class="network-node" cx="1520" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1760" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1520" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1480" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-            <line x1="1620" y1="540" x2="1520" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1760" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1520" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1480" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-    </svg>
-
-    <header>
-        <nav>
-            <a href="../index.html" class="logo">TM</a>
-            <a href="../index.html" class="back-link">
-                <svg class="ic ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Torna alla Home
-            </a>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <div class="hero-content">
-            <svg class="hero-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#00d4ff" />
-                        <stop offset="100%" style="stop-color:#00d4ff" />
-                    </linearGradient>
-                </defs>
-                <circle cx="100" cy="100" r="50" fill="url(#heroGrad)" opacity="0.3" />
-                <circle cx="100" cy="100" r="35" fill="url(#heroGrad)" opacity="0.6" />
-                <circle cx="100" cy="100" r="20" fill="url(#heroGrad)" />
-                <rect x="90" y="50" width="20" height="100" fill="#0a0e27" opacity="0.7" />
-                <rect x="50" y="90" width="100" height="20" fill="#0a0e27" opacity="0.7" />
-                <circle cx="70" cy="70" r="10" fill="#00d4ff" />
-                <circle cx="130" cy="70" r="10" fill="#00d4ff" />
-                <circle cx="70" cy="130" r="10" fill="#00d4ff" />
-                <circle cx="130" cy="130" r="10" fill="#00d4ff" />
-            </svg>
-            <h1>AI Practical Applications</h1>
-            <p>Propongo soluzioni smart custom che integrano AI e automazione per risolvere
-                problemi e ottimizzare i processi aziendali. Dal concept alla produzione.</p>
-        </div>
-    </section>
-
-    <section id="services">
-        <h2 class="section-title">Cosa Offro</h2>
-        <p class="section-subtitle">Soluzioni AI su misura per ogni esigenza di business</p>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="25" width="50" height="50" rx="8" fill="#00d4ff" opacity="0.6" />
-                    <circle cx="50" cy="40" r="8" fill="#0a0e27" />
-                    <rect x="35" y="55" width="30" height="4" rx="2" fill="#0a0e27" opacity="0.6" />
-                    <rect x="35" y="63" width="20" height="4" rx="2" fill="#0a0e27" opacity="0.6" />
-                </svg>
-                <h3>Chatbot Intelligenti</h3>
-                <p>Assistenti conversazionali AI-powered per customer service, lead generation, supporto tecnico e
-                    automazione FAQ.</p>
-            </div>
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="30" width="40" height="40" rx="5" fill="#00d4ff" opacity="0.5" />
-                    <rect x="35" y="35" width="30" height="20" fill="#0a0e27" opacity="0.7" />
-                    <circle cx="50" cy="62" r="5" fill="#00d4ff" />
-                </svg>
-                <h3>Computer Vision</h3>
-                <p>Sistemi semplici di riconoscimento immagini, object detection, quality control automatico, analisi video.</p>
-            </div>
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M 30 70 Q 40 40 50 50 T 70 30" stroke="#00d4ff" stroke-width="4" fill="none" />
-                    <circle cx="30" cy="70" r="5" fill="#00d4ff" />
-                    <circle cx="50" cy="50" r="5" fill="#00d4ff" />
-                    <circle cx="70" cy="30" r="5" fill="#00d4ff" />
-                </svg>
-                <h3>Predictive Analytics</h3>
-                <p>Modelli predittivi per forecasting vendite, demand planning, manutenzione
-                    predittiva e ottimizzazione inventario.</p>
-            </div>
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="40" width="60" height="30" rx="5" fill="#00d4ff" opacity="0.6" />
-                    <rect x="25" y="48" width="15" height="14" fill="#0a0e27" opacity="0.7" />
-                    <rect x="45" y="48" width="30" height="4" rx="2" fill="#0a0e27" opacity="0.6" />
-                    <rect x="45" y="56" width="25" height="4" rx="2" fill="#0a0e27" opacity="0.6" />
-                </svg>
-                <h3>NLP & Text Analysis</h3>
-                <p>Sentiment analysis, document classification, entity extraction, summarization automatica e traduzione
-                    con modelli linguistici avanzati tramite chiavi API.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="process">
-        <h2 class="section-title">Il Mio Processo di Sviluppo</h2>
-
-        <div class="process-timeline">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h3>Discovery & Requirements</h3>
-                    <p>Analisi approfondita del problema, definizione KPI, studio fattibilità tecnica, valutazione dati
-                        disponibili e stesura specifiche funzionali.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h3>Data Preparation & Modeling</h3>
-                    <p>Raccolta e pulizia dati, tuning e validazione performance.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h3>Application Development</h3>
-                    <p>Sviluppo backend API, frontend UI/UX ibrido AI, integrazione modelli AI, implementazione business logic e
-                        connessione con sistemi esistenti.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <h3>Monitoring</h3>
-                    <p>Testing e iterazioni basate su feedback reali.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="case-studies">
-        <h2 class="section-title">Progetti Realizzati</h2>
-        <p class="section-subtitle">Applicazioni AI che ho applicato</p>
-
-        <div class="case-studies">
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ai-applications/Arbiter.png" alt="Arbiter" />
-                </div>
-                <div class="case-content">
-                    <h3>ARBITER: Filtro News & Content Creator</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Molti professionisti non hanno tempo né strumenti per filtrare notizie, fake news e contenuti irrilevanti, 
-                            né per trasformare velocemente le informazioni rilevanti in contenuti pronti per LinkedIn..</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Web app ARBITER in stile terminale retro, sviluppata in Streamlit e Pyhton e integrata con modelli API come Gemini 2.5, 
-                            motore di ricerca DuckDuckGo e parser testi, con moduli dedicati al filitro, organizzazione e produzione post.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Creazione rapida di titoli, sintesi a bullet e post LinkedIn pronti alla pubblicazione, migliorando la produttività di marketer, 
-                            content creator e professionisti tech/business.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ai-applications/Illuminazione_AI.png" alt="Studio logico illuminazione AI" />
-                </div>
-                <div class="case-content">
-                    <h3>Studio logico illuminazione AI</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Un architetto richiedeva una consulenza su come gestire l'illuminazione in una sezione storica della città di Roma,
-                        per vedere in prima persona un eventuale modello 3D del progetto finale.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Modello GPT addestrato con dati urbanistici e dati architettonici contestuali alla natura storica del progetto,
-                        insieme ad un ambiente di metaverso aggiornato con la nuova illuminazione.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Progettazione efficace e consegna dell'ambiente e del modello addestrato all'architetto,
-                        con alto indice di soddisfazione.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ai-applications/Avatar_AI_addetto.png" alt="Avatar AI addetto all'inventario" />
-                </div>
-                <div class="case-content">
-                    <h3>Avatar AI addetto all'inventario</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Un negozio di assistenza informatica a Roma aveva bisogno di un modello AI che catturasse l'occhio dei clienti e
-                        potesse rispondere a domande basiche poste da questi ultimi.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Sistema custom per rilevare espressioni facciali e parole in tempo reale. Integrazione con
-                            PC e webcam e installazione in totem verticale.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Avatar che interagisce con i clienti, generando interesse crescente
-                         e feedback positivo.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="technologies">
-        <h2 class="section-title">Stack Tecnologico</h2>
-        <p class="section-subtitle">Tecnologie e framework per applicazioni AI.</p>
-
-        <div class="tech-stack">
-            <span class="tech-badge">Antigravity</span>
-            <span class="tech-badge">Claude</span>
-            <span class="tech-badge">Perplexity</span>
-            <span class="tech-badge">Grok</span>
-            <span class="tech-badge">ChatGPT</span>
-            <span class="tech-badge">Gemini</span>
-            <span class="tech-badge">ConvAI</span>
-            <span class="tech-badge">Manus</span>
-        </div>
-    </section>
-
-    <section id="faq">
-        <h2 class="section-title">Domande Frequenti</h2>
-
-        <div class="faq-container">
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Quanto tempo richiede sviluppare una soluzione AI?</h3>
-                <p>Dipende dalla complessità. Un chatbot base può richiedere 2-3 settimane, mentre sistemi predittivi
-                possono richiedere 2-4 mesi. Fornisco sempre una timeline dettagliata dopo la fase di
-                allineamento.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Serve avere già dei dati per iniziare?</h3>
-                <p>Idealmente sì, ma non è obbligatorio. Posso aiutare a definire una strategia di raccolta dati,
-                    o sfruttare con modelli pre-addestrati per
-                    partire subito.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Come viene garantita la privacy e sicurezza dei dati?</h3>
-                <p>I sistemi che utilizzo sono creati in maniera da rispettare le normative correnti vigenti sulla
-                    privacy. Ogni dato caricato non rimane realmente in mio possesso
-                    e può essere revocato in ogni momento.</p>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <div class="cta-section">
-            <h2>Pronti a Sviluppare la Vostra AI Solution?</h2>
-            <p>Discutiamo del vostro progetto e implementiamo la nuova soluzione custom nel vostro workflow!</p>
-            <div>
-                <a href="mailto:tizianomazzetti@gmail.com" data-email="tizianomazzetti@gmail.com" class="btn btn-primary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Richiedi Consulenza</a>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Tiziano Mazzetti - AI Consultant | <a href="../index.html"
-                style="color: #00d4ff; text-decoration: none;">Torna alla Home</a></p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="skill-anim.js"></script>
-    <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
-    <script type="module" src="skill-particles.js"></script>
+<header class="testata">
+  <a class="nome" href="../index.html">T. Mazzetti</a>
+  <nav aria-label="Sezioni">
+    <a href="../index.html#lavori">Lavori</a>
+    <a href="../index.html#traduzioni">Traduzioni</a>
+    <a href="../index.html#contatti">Contatti</a>
+  </nav>
+</header>
+<main>
+<section class="fascia giallo"><div class="dentro titolo">
+<h1>Strumenti con l’AI</h1>
+<p>Chatbot, automazioni e piccole applicazioni su misura. Si parte da un lavoro ripetitivo che ti porta via tempo e si vede se l’AI può toglierlo di mezzo.</p>
+</div></section>
+<section class="fascia"><div class="dentro casi">
+<article class="caso"><img src="../img/arbiter.webp" width="1100" height="482" alt="L’interfaccia di Arbiter, verde su nero" loading="lazy"><div><h3>Arbiter</h3><p>Filtra le notizie, scarta quelle false o inutili e prepara titolo, sintesi e post per LinkedIn.</p><p>Ha la faccia di un vecchio terminale. Sotto ci sono Python, Streamlit, Gemini e la ricerca di DuckDuckGo.</p></div></article>
+<article class="caso"><img src="../img/klaus.webp" width="1100" height="510" alt="Klaus, l’avatar nell’ufficio del negozio" loading="lazy"><div><h3>Klaus, il commesso digitale</h3><p>Un avatar su totem per un negozio di informatica di Roma: vede e ascolta chi ha davanti e risponde alle domande di base.</p></div></article>
+<article class="caso senza"><div><h3>L’illuminazione di una zona storica di Roma</h3><p>Un architetto voleva capire come illuminarla e vedere il risultato prima dei lavori.</p><p>Gli ho consegnato un modello GPT istruito con i dati urbanistici e architettonici del progetto, e una stanza virtuale con la nuova illuminazione già accesa.</p><small>Le immagini di questo lavoro sono riservate.</small></div></article>
+</div></section>
+<section class="fascia nero"><div class="dentro">
+<div class="attacco"><h2>Come si lavora</h2></div>
+<ol class="due">
+<li><h3>Il problema</h3><p>Guardiamo cosa ti fa perdere tempo e se ha senso usare l’AI.</p></li>
+<li><h3>I dati</h3><p>Raccolgo e pulisco quello che serve.</p></li>
+<li><h3>L’applicazione</h3><p>La costruisco e la collego agli strumenti che usi già.</p></li>
+<li><h3>L’uso vero</h3><p>La provi, mi dici cosa non va e la correggo.</p></li>
+</ol>
+</div></section>
+<section class="fascia"><div class="dentro">
+<div class="attacco"><h2>Domande</h2></div>
+<div class="due">
+<div><h3>Che cosa puoi costruire?</h3><p>Assistenti per clienti e domande frequenti, riconoscimento di immagini, previsioni su vendite e scorte, analisi e sintesi di testi.</p></div>
+<div><h3>Quanto ci vuole?</h3><p>Due o tre settimane per un chatbot semplice, da due a quattro mesi per un sistema che fa previsioni.</p></div>
+<div><h3>Mi servono già dei dati?</h3><p>Aiuta, ma non è obbligatorio. Si può partire da modelli già pronti e raccogliere i dati strada facendo.</p></div>
+<div><h3>Che fine fanno i miei dati?</h3><p>Restano tuoi: non li tengo io e puoi revocarli quando vuoi. Lavoro nel rispetto delle norme sulla privacy.</p></div>
+</div>
+<p class="strumenti">Uso Claude, ChatGPT, Gemini, Grok, Perplexity, Manus, ConvAI e Antigravity.</p>
+</div></section>
+<section class="fascia giallo contatti"><div class="dentro">
+<h2>Parliamone</h2>
+<a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
+<nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="modellazione-3d.html">Modellazione 3D</a> <a href="formazione.html">Formazione</a></nav>
+</div></section>
+</main>
+<footer>Tiziano Mazzetti, Roma.</footer>
 </body>
-
 </html>

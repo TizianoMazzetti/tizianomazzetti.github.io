@@ -1,402 +1,63 @@
 <!DOCTYPE html>
 <html lang="it">
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modellazione 3D | Tiziano Mazzetti</title>
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#0d0c0b">
-    <link rel="stylesheet" href="skill-page.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modellazione 3D | Tiziano Mazzetti</title>
+<meta name="description" content="Ambienti e oggetti 3D in Blender, ottimizzati per la realtà virtuale.">
+<meta name="theme-color" content="#131313">
+<link rel="canonical" href="https://tizianomazzetti.github.io/skills/modellazione-3d.html">
+<meta property="og:title" content="Modellazione 3D | Tiziano Mazzetti">
+<meta property="og:description" content="Ambienti e oggetti 3D in Blender, ottimizzati per la realtà virtuale.">
+<meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
-
-
 <body>
-    <canvas id="bg-particles"></canvas>
-    <svg class="tech-network" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.9" />
-                <stop offset="50%" style="stop-color:#0096ff;stop-opacity:0.7" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.5" />
-            </linearGradient>
-            <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#0096ff;stop-opacity:0.8" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.6" />
-            </linearGradient>
-            <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-            <filter id="glow-strong">
-                <feGaussianBlur stdDeviation="6" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-        </defs>
-
-
-        <g class="network-orbit">
-            <circle cx="300" cy="300" r="120" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="300" cy="300" r="90" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="300" cy="300" r="60" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-
-            <ellipse cx="300" cy="300" rx="120" ry="40" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="40" ry="120" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="100" ry="100" fill="none" stroke="url(#techGrad)" stroke-width="1.5"
-                opacity="0.4" transform="rotate(45 300 300)" />
-
-
-            <circle class="network-node" cx="180" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="460" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="180" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="140" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="140" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="460" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-
-            <line x1="300" y1="300" x2="180" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="460" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="180" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="140" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="140" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="460" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-
-
-        <g class="network-orbit" style="animation-direction: reverse;">
-            <circle cx="1620" cy="540" r="100" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="1620" cy="540" r="75" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="1620" cy="540" r="50" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-
-            <ellipse cx="1620" cy="540" rx="100" ry="35" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="1620" cy="540" rx="35" ry="100" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-
-
-            <circle class="network-node" cx="1520" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1760" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1520" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1480" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-
-            <line x1="1620" y1="540" x2="1520" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1760" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1520" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1480" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-    </svg>
-
-
-    <header>
-        <nav>
-            <a href="../index.html" class="logo">TM</a>
-            <a href="../index.html" class="back-link">
-                <svg class="ic ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Torna alla Home
-            </a>
-        </nav>
-    </header>
-
-
-    <section class="hero">
-        <div class="hero-content">
-            <svg class="hero-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#00d4ff" />
-                        <stop offset="100%" style="stop-color:#0096ff" />
-                    </linearGradient>
-                </defs>
-                <polygon points="100,30 160,70 160,130 100,170 40,130 40,70" fill="url(#heroGrad)" opacity="0.6" />
-                <polygon points="100,50 140,75 140,125 100,150 60,125 60,75" fill="url(#heroGrad)" opacity="0.8" />
-                <polygon points="100,70 120,82 120,118 100,130 80,118 80,82" fill="url(#heroGrad)" />
-                <circle cx="100" cy="100" r="15" fill="#0a0e27" opacity="0.7" />
-                <circle cx="100" cy="100" r="8" fill="#00d4ff" />
-            </svg>
-            <h1>Modellazione 3D per Metaverso</h1>
-            <p>Specializzazione nella creazione di asset e ambienti 3D ottimizzati per esperienze immersive e virtuali. Dalla concept art alla realizzazione di stanze virtuali e oggetti interattivi con Blender per Metaverso.</p>
-        </div>
-    </section>
-
-
-    <section id="services">
-        <h2 class="section-title">Cosa Offro</h2>
-        <p class="section-subtitle">Servizi di design e modellazione 3D focalizzati sull'immersività</p>
-
-
-        <div class="services-grid">
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="40" width="40" height="30" fill="#00d4ff" opacity="0.6" />
-                    <rect x="25" y="35" width="40" height="30" fill="#00d4ff" opacity="0.7" />
-                    <rect x="20" y="30" width="40" height="30" fill="#00d4ff" opacity="0.8" />
-                </svg>
-                <h3>Asset Interattivi per Metaverso</h3>
-                <p>Modellazione di oggetti di scena, arredamento e elementi scenici ottimizzati per la bassa latenza.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <polygon points="50,25 75,40 75,60 50,75 25,60 25,40" fill="#00d4ff" opacity="0.7" />
-                    <circle cx="50" cy="50" r="12" fill="#0096ff" />
-                    <circle cx="35" cy="45" r="6" fill="#00d4ff" opacity="0.6" />
-                    <circle cx="65" cy="45" r="6" fill="#00d4ff" opacity="0.6" />
-                </svg>
-                <h3>Ambientazioni Virtuali (Stanze)</h3>
-                <p>Creazione e allestimento completo di spazi e stanze virtuali metaversali usufruibili tramite visore, computer e smartphone.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="50" width="50" height="30" fill="#00d4ff" opacity="0.5" />
-                    <polygon points="25,50 50,30 75,50" fill="#00d4ff" opacity="0.7" />
-                    <rect x="40" y="60" width="10" height="20" fill="#0a0e27" opacity="0.6" />
-                </svg>
-                <h3>Ottimizzazione e Conversione</h3>
-                <p>Conversione di modelli 3D esistenti e ottimizzazione della geometria per garantire performance fluide su visori VR e piattaforme di metaverso.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="30" width="40" height="40" rx="5" fill="#00d4ff" opacity="0.6" />
-                    <polygon points="50,40 60,50 50,60 40,50" fill="#0096ff" />
-                    <circle cx="35" cy="35" r="3" fill="#00d4ff" />
-                    <circle cx="65" cy="35" r="3" fill="#00d4ff" />
-                    <circle cx="35" cy="65" r="3" fill="#00d4ff" />
-                    <circle cx="65" cy="65" r="3" fill="#00d4ff" />
-                </svg>
-                <h3>Avatar con Integrazione AI</h3>
-                <p>Modellazione di personaggi e avatar compatibili con sistemi di AI per conversazioni e interazioni realistiche all'interno degli spazi virtuali.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="process">
-        <h2 class="section-title">Il Mio Workflow con Blender</h2>
-
-
-        <div class="process-timeline">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h3>Concept & Progettazione Tecnica</h3>
-                    <p>Definizione delle specifiche (es. poly count target, dimensioni delle texture) e sviluppo del concept visivo.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h3>Modellazione e Ottimizzazione in Blender</h3>
-                    <p>Modellazione High/Low Poly, Retopology mirata e ottimizzazione della geometria direttamente in Blender per garantire performance fluide.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h3>UV Mapping & Texturing</h3>
-                    <p>Creazione di UV mapping efficiente, generazione di texture PBR e ottimizzazione dei materiali per un rendering realistico.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <h3>Rendering & Export (GLB/FBX)</h3>
-                    <p>Illuminazione della scena e rendering finale con motori di Blender (Cycles/Eevee). Export nel formato richiesto (GLB/GLTF, FBX e OBJ).</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="case-studies">
-        <h2 class="section-title">Progetti Metaverso</h2>
-        <p class="section-subtitle">Esempi di ambienti virtuali e asset immersivi realizzati</p>
-
-
-        <div class="case-studies">
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/modellazione-3d/Showroom_Miss_Italia.png" alt="Showroom Virtuale Miss Italia" />
-                </div>
-                <div class="case-content">
-                    <h3>Sviluppo Showroom Virtuale Miss Italia</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4>
-                        <p>Gli organizzatori di Miss Italia volevano avere uno showroom persistente virtuale pubblico per accompagnare i visitatori nella storia dell'evento .</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Progettazione e modellazione della stanza virtuale in Blender, ottimizzazione degli asset a basso poly-count e integrazione con i prop.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Stanza virtuale completamente navigabile, esperienza immersiva fluida e utilizzo da parte di decine di utenti contemporaneamente, riducendo i costi di un evento fisico.</p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/modellazione-3d/Formazione_SweetHome3D.png" alt="Formazione SweetHome3D" />
-                </div>
-                <div class="case-content">
-                    <h3>Formazione Smart su SweetHome3D</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4>
-                        <p>Era necessario istruire un nuovo studente all'utilizzo del programma simil-CAD, open source SweetHome3D.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Modellazione guidata attraverso sessioni su Team Viewer, fino al completamento del progetto, in questo caso, un museo della musica.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Stanza di metaverso completata, integrazione nella piattaforma (Spatial) e visitabile dagli utenti.</p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/modellazione-3d/Ambiente_Lucca_Comics.png" alt="Ambiente VR Lucca Comics" />
-                </div>
-                <div class="case-content">
-                    <h3>Ambiente VR per Lucca Comics</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4>
-                        <p>Era stato richiesto dall'organizzazione un ambiente VR per l'esposizione del celebre anime anni '80 "Gundam".</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Design di un ambiente composto da un hangar, modelli a grandezza naturale dei robot e skybox tematica.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Riscosso alto indice di gradimento e richieste collaborazioni ulteriori.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="technologies">
-        <h2 class="section-title">Software & Tecnologie</h2>
-        <p class="section-subtitle">Toolset professionale focalizzato su Blender per l'ecosistema Web3</p>
-
-
-        <div class="tech-stack">
-            <span class="tech-badge">Blender 3D (Modelling & Sculpting)</span>
-            <span class="tech-badge">Blender (Cycles/Eevee Rendering)</span>
-            <span class="tech-badge">Retopology & UV Mapping</span>
-            <span class="tech-badge">SweetHome 3D</span>
-            <span class="tech-badge">Metaverso / VR Design</span>
-            <span class="tech-badge">GLB/GLTF Export</span>
-        </div>
-    </section>
-
-
-    <section id="faq">
-        <h2 class="section-title">Domande Frequenti</h2>
-
-
-        <div class="faq-container">
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> In quali formati vengono consegnati i modelli 3D?</h3>
-                <p>Fornisco i modelli principalmente nei formati standard per 3D: GLB/GLTF, FBX e OBJ. Posso anche fornire il file BLEND nativo su richiesta.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Quanto tempo richiede un ambiente virtuale?</h3>
-                <p>Dipende dalla complessità e dalle dimensioni. Un singolo asset ottimizzato può richiedere 1-2 giorni, mentre la progettazione e modellazione completa di una stanza virtuale complessa richiede in media 2-4 settimane, incluso testing e ottimizzazione.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> I modelli sono ottimizzati per l'uso in VR?</h3>
-                <p>Assolutamente! La mia esperienza è focalizzata sulla creazione di asset per garantire performance elevate e un frame rate stabile sui visori come Meta Quest 2 e 3.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Qual è il software principale che viene utilizzato?</h3>
-                <p>Il mio tool primario è Blender. Lo utilizzo per tutte le fasi del workflow: modellazione, ottimizzazione della geometria, texturing e rendering.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section>
-        <div class="cta-section">
-            <h2>Pronti a dare vita al vostro Metaverso?</h2>
-            <p>Discutiamo del vostro progetto!</p>
-            <div>
-                <a href="mailto:tizianomazzetti@gmail.com" data-email="tizianomazzetti@gmail.com" class="btn btn-primary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Richiedi Consulenza</a>
-            </div>
-        </div>
-    </section>
-
-
-    <footer>
-        <p>&copy; 2025 Tiziano Mazzetti - AI Consultant | <a href="../index.html"
-                style="color: #00d4ff; text-decoration: none;">Torna alla Home</a></p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="skill-anim.js"></script>
-    <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
-    <script type="module" src="skill-particles.js"></script>
+<header class="testata">
+  <a class="nome" href="../index.html">T. Mazzetti</a>
+  <nav aria-label="Sezioni">
+    <a href="../index.html#lavori">Lavori</a>
+    <a href="../index.html#traduzioni">Traduzioni</a>
+    <a href="../index.html#contatti">Contatti</a>
+  </nav>
+</header>
+<main>
+<section class="fascia giallo"><div class="dentro titolo">
+<h1>Modellazione 3D</h1>
+<p>Lavoro in Blender, dalla prima bozza al file finito. Modello soprattutto per la VR, dove ogni poligono di troppo si sente.</p>
+</div></section>
+<section class="fascia"><div class="dentro casi">
+<article class="caso"><img src="../img/miss-italia.webp" width="1100" height="510" alt="La stanza virtuale di Miss Italia, con pavimento a scacchi e cupola di vetro" loading="lazy"><div><h3>Lo showroom di Miss Italia</h3><p>Gli organizzatori volevano uno spazio pubblico sempre aperto, per accompagnare i visitatori nella storia del concorso.</p><p>Ho progettato e modellato la stanza tenendo basso il numero di poligoni. Ci sono entrate decine di persone contemporaneamente, senza i costi di un evento fisico.</p></div></article>
+<article class="caso"><img src="../img/lucca-comics.webp" width="1100" height="510" alt="L’hangar di Gundam, con un robot bianco e lo spazio all’esterno" loading="lazy"><div><h3>L’hangar di Gundam per Lucca Comics</h3><p>Un ambiente VR dedicato all’anime: l’hangar, i robot a grandezza naturale e il cielo a tema. È piaciuto, e mi hanno chiesto altre collaborazioni.</p></div></article>
+<article class="caso"><img class="intera" src="../img/sweethome3d.webp" width="800" height="533" alt="Piante di due piani di una casa in SweetHome3D" loading="lazy"><div><h3>Lezioni di SweetHome3D</h3><p>Ho insegnato a un nuovo studente a usare questo programma, simile a un CAD e open source, con sessioni su TeamViewer.</p><p>Alla fine ha completato un museo della musica, che abbiamo portato su Spatial e aperto ai visitatori.</p></div></article>
+</div></section>
+<section class="fascia nero"><div class="dentro">
+<div class="attacco"><h2>Come si lavora</h2></div>
+<ol class="due">
+<li><h3>La bozza</h3><p>Misure, limiti di poligoni e texture, aspetto generale.</p></li>
+<li><h3>Il modello</h3><p>Lo costruisco in Blender e alleggerisco la geometria.</p></li>
+<li><h3>I materiali</h3><p>UV e texture PBR, curate per restare leggere.</p></li>
+<li><h3>La consegna</h3><p>Luci, rendering ed esportazione nel formato che ti serve.</p></li>
+</ol>
+</div></section>
+<section class="fascia"><div class="dentro">
+<div class="attacco"><h2>Domande</h2></div>
+<div class="due">
+<div><h3>In che formato consegni?</h3><p>GLB/GLTF, FBX e OBJ. Se lo chiedi, anche il file di Blender.</p></div>
+<div><h3>Quanto ci vuole?</h3><p>Uno o due giorni per un singolo oggetto, da due a quattro settimane per una stanza complessa, prove comprese.</p></div>
+<div><h3>Gireranno bene in VR?</h3><p>Sì, li preparo per i Meta Quest 2 e 3.</p></div>
+<div><h3>Puoi sistemare modelli che ho già?</h3><p>Sì, li converto e ne alleggerisco la geometria.</p></div>
+</div>
+<p class="strumenti">Uso Blender (Cycles ed Eevee) e SweetHome3D.</p>
+</div></section>
+<section class="fascia giallo contatti"><div class="dentro">
+<h2>Parliamone</h2>
+<a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
+<nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="ai-applications.html">Strumenti con l’AI</a> <a href="formazione.html">Formazione</a></nav>
+</div></section>
+</main>
+<footer>Tiziano Mazzetti, Roma.</footer>
 </body>
-
-
 </html>
-

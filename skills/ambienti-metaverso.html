@@ -1,423 +1,64 @@
 <!DOCTYPE html>
 <html lang="it">
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ambienti Metaverso | Tiziano Mazzetti</title>
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#0d0c0b">
-    <link rel="stylesheet" href="skill-page.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stanze virtuali | Tiziano Mazzetti</title>
+<meta name="description" content="Showroom, aule ed eventi in realtà virtuale, da visore o da browser.">
+<meta name="theme-color" content="#131313">
+<link rel="canonical" href="https://tizianomazzetti.github.io/skills/ambienti-metaverso.html">
+<meta property="og:title" content="Stanze virtuali | Tiziano Mazzetti">
+<meta property="og:description" content="Showroom, aule ed eventi in realtà virtuale, da visore o da browser.">
+<meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
-
-
 <body>
-    <canvas id="bg-particles"></canvas>
-    <svg class="tech-network" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.9" />
-                <stop offset="50%" style="stop-color:#00d4ff;stop-opacity:0.7" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.5" />
-            </linearGradient>
-            <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.6" />
-            </linearGradient>
-            <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-            <filter id="glow-strong">
-                <feGaussianBlur stdDeviation="6" result="coloredBlur" />
-                <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                </feMerge>
-            </filter>
-        </defs>
-
-
-        <g class="network-orbit">
-            <circle cx="300" cy="300" r="120" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="300" cy="300" r="90" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="300" cy="300" r="60" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-
-            <ellipse cx="300" cy="300" rx="120" ry="40" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="40" ry="120" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="300" cy="300" rx="100" ry="100" fill="none" stroke="url(#techGrad)" stroke-width="1.5"
-                opacity="0.4" transform="rotate(45 300 300)" />
-
-
-            <circle class="network-node" cx="180" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="460" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="420" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="180" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="140" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="140" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="300" cy="460" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-
-            <line x1="300" y1="300" x2="180" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="460" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="420" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="180" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="140" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="140" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="300" y1="300" x2="300" y2="460" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-
-
-        <g class="network-orbit" style="animation-direction: reverse;">
-            <circle cx="1620" cy="540" r="100" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6" />
-            <circle cx="1620" cy="540" r="75" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5" />
-            <circle cx="1620" cy="540" r="50" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4" />
-
-
-            <ellipse cx="1620" cy="540" rx="100" ry="35" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-            <ellipse cx="1620" cy="540" rx="35" ry="100" fill="none" stroke="url(#techGrad2)" stroke-width="2"
-                opacity="0.5" />
-
-
-            <circle class="network-node" cx="1520" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1760" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1720" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1520" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-            <circle class="network-node" cx="1480" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)" />
-
-
-            <line x1="1620" y1="540" x2="1520" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1760" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1720" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1520" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-            <line x1="1620" y1="540" x2="1480" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6"
-                filter="url(#glow)" />
-        </g>
-    </svg>
-
-
-    <header>
-        <nav>
-            <a href="../index.html" class="logo">TM</a>
-            <a href="../index.html" class="back-link">
-                <svg class="ic ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Torna alla Home
-            </a>
-        </nav>
-    </header>
-
-
-    <section class="hero">
-        <div class="hero-content">
-            <svg class="hero-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#00d4ff" />
-                        <stop offset="100%" style="stop-color:#00d4ff" />
-                    </linearGradient>
-                </defs>
-                <circle cx="100" cy="100" r="60" fill="url(#heroGrad)" opacity="0.3" />
-                <circle cx="100" cy="100" r="45" fill="url(#heroGrad)" opacity="0.5" />
-                <circle cx="100" cy="100" r="30" fill="url(#heroGrad)" />
-                <rect x="70" y="95" width="60" height="10" fill="#0a0e27" opacity="0.8" />
-                <rect x="95" y="70" width="10" height="60" fill="#0a0e27" opacity="0.8" />
-                <circle cx="75" cy="75" r="8" fill="#0a0e27" />
-                <circle cx="125" cy="75" r="8" fill="#0a0e27" />
-                <circle cx="75" cy="125" r="8" fill="#0a0e27" />
-                <circle cx="125" cy="125" r="8" fill="#0a0e27" />
-            </svg>
-            <h1>Ambienti Metaverso</h1>
-            <p>Progetto e sviluppo mondi virtuali immersivi per business, eventi, formazione e intrattenimento. Creo
-                esperienze 3D interattive che connettono persone da tutto il mondo in spazi digitali coinvolgenti.</p>
-        </div>
-    </section>
-
-
-    <section id="services">
-        <h2 class="section-title">Cosa Offro</h2>
-
-
-        <div class="services-grid">
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="30" width="60" height="40" rx="5" fill="#00d4ff" opacity="0.7" />
-                    <rect x="30" y="40" width="15" height="20" fill="#0a0e27" opacity="0.6" />
-                    <rect x="55" y="40" width="15" height="20" fill="#0a0e27" opacity="0.6" />
-                    <rect x="35" y="75" width="30" height="3" fill="#00d4ff" />
-                </svg>
-                <h3>Showroom Virtuali</h3>
-                <p>Spazi espositivi 3D per presentare prodotti e servizi in modo innovativo. I visitatori possono
-                    esplorare, interagire e acquistare in un ambiente immersivo.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="40" r="15" fill="#00d4ff" />
-                    <ellipse cx="50" cy="75" rx="20" ry="15" fill="#00d4ff" opacity="0.8" />
-                    <circle cx="30" cy="45" r="10" fill="#00d4ff" opacity="0.6" />
-                    <circle cx="70" cy="45" r="10" fill="#00d4ff" opacity="0.6" />
-                </svg>
-                <h3>Eventi Virtuali</h3>
-                <p>Organizzazione di fiere, concerti e meeting in ambienti metaverso personalizzati con
-                    networking, stand espositivi e sale conferenze.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="25" width="50" height="50" rx="5" fill="#00d4ff" opacity="0.5" />
-                    <rect x="35" y="35" width="30" height="20" fill="#0a0e27" opacity="0.7" />
-                    <rect x="35" y="60" width="12" height="10" fill="#00d4ff" />
-                    <rect x="53" y="60" width="12" height="10" fill="#00d4ff" />
-                </svg>
-                <h3>Spazi Formativi VR</h3>
-                <p>Aule virtuali, laboratori e ambienti di training immersivi per formazione aziendale, corsi
-                     e workshop interattivi.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="process">
-        <h2 class="section-title">Il Mio Processo di Lavoro</h2>
-
-
-        <div class="process-timeline">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h3>Concept e Design</h3>
-                    <p>Definizione degli obiettivi, target audience e funzionalità desiderate. Creazione di concept art AI
-                         e architettura dell'ambiente virtuale.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h3>Modellazione 3D</h3>
-                    <p>Sviluppo di asset 3D ottimizzati, texturing e creazione dell'ambiente completo con
-                        attenzione alle performance e all'estetica.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h3>Programmazione e Interattività</h3>
-                    <p>Implementazione delle meccaniche, sistemi di networking, interazioni con
-                        oggetti e integrazione di funzionalità innovative.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <h3>Testing e Launch</h3>
-                    <p>Test di usabilità, ottimizzazione performance, beta testing con utenti reali e deployment su
-                        piattaforme metaverso (Spatial, custom).</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="case-studies">
-        <h2 class="section-title">Progetti Realizzati</h2>
-
-
-        <div class="case-studies">
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ambienti-metaverso/Classe_VR.png" alt="Classe VR" />
-                </div>
-                <div class="case-content">
-                    <h3>Classe VR</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Nella mia esperienza precedente, avevamo bisogno di un luogo virtuale dove fare lezione e
-                            caricare materiale per lo studio in tempo reale.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Creata una colossale soluzione con più di 100 stanze virtuali, ognuna collegata ad una lezione e
-                            a loro volta unite tra loro, in maniera da creare un flow di apprendimento unico.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>In poco più di una settimana abbiamo realizzato l'ambiente per intero, per noi e per i futuri partecipanti
-                            all'esperienza della classe virtuale.</p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ambienti-metaverso/Filiera_Virtuale.png" alt="Filiera Virtuale" />
-                </div>
-                <div class="case-content">
-                    <h3>Filiera Virtuale</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Era stata commissionata una stanza VR che doveva mostrare tutta la vita di un bene materiale,
-                            dalla fabbrica al consumatore.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Creato un ambiente con 4 sub-stanze, ognuna visitabile in qualsiasi ordine, che mostrava: Fabbrica, Stoccaggio,
-                            Vendita e Consumatore.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Progetto consegnato ad una fiera di Confindustria locale ed ottenuto alto indice di gradimento.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/ambienti-metaverso/Negozio_Virtuale.png" alt="Negozio Virtuale" />
-                </div>
-                <div class="case-content">
-                    <h3>Negozio Virtuale</h3>
-                    <div class="problem">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Problema</h4>
-                        <p>Un negozio di assistenza informatica aveva bisogno di uno showroom virtuale
-                            sui servizi offerti.</p>
-                    </div>
-                    <div class="solution">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4>
-                        <p>Creato ampio ambiente open-space virtuale, in cui sono stati caricati sia filmati
-                            che immagini a scopo promozionale.</p>
-                    </div>
-                    <div class="result">
-                        <h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4>
-                        <p>Curiosità aumentata e di conseguenza affluenza da parte dei
-                            consumatori che visitavano lo showroom virtuale da visore.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="technologies">
-        <h2 class="section-title">Tecnologie Utilizzate</h2>
-        <p class="section-subtitle">Piattaforme e strumenti per creare metaversi di qualità</p>
-
-
-        <div class="tech-stack">
-            <span class="tech-badge">Blender</span>
-            <span class="tech-badge">Spatial.io</span>
-            <span class="tech-badge">3D Asset Stock</span>
-            <span class="tech-badge">VR/AR Ready</span>
-            <span class="tech-badge">Meta Quest 2 & 3</span>
-        </div>
-    </section>
-
-
-    <section id="faq">
-        <h2 class="section-title">Domande Frequenti</h2>
-
-
-        <div class="faq-container">
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Serve un visore VR per accedere al metaverso?</h3>
-                <p>No, gli ambienti che creo sono accessibili da browser web, smartphone e PC senza
-                    necessità di visori VR. Tuttavia, offro particolare supporto per visori Meta Quest,
-                      per un'esperienza ancora più immersiva.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Quante persone possono accedere contemporaneamente?</h3>
-                <p>Dipende dalla piattaforma e dall'infrastruttura scelta. Posso creare ambienti che supportano da 20-30
-                    utenti simultanei fino a centinaia di partecipanti per eventi su larga scala, con architetture
-                    scalabili basate su cloud.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Posso integrare NFT e criptovalute?</h3>
-                <p>Assolutamente sì! Posso integrare wallet crypto, token NFT, sistemi di pagamento blockchain e
-                    meccaniche play-to-earn nel tuo metaverso, utilizzando smart contract su Ethereum, Polygon o altre
-                    blockchain.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Quanto tempo richiede creare un ambiente metaverso?</h3>
-                <p>Un ambiente base può richiedere 3-4 settimane, mentre progetti complessi con funzionalità avanzate
-                    possono richiedere 2-4 mesi. La timeline dipende dalla complessità degli asset 3D, delle interazioni
-                    e delle integrazioni richieste.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Posso aggiornare e modificare l'ambiente dopo il lancio?</h3>
-                <p>Certamente! Gli ambienti metaverso sono progettati per essere facilmente aggiornabili. Posso
-                    aggiungere nuovi asset, organizzare eventi temporanei e implementare nuove
-                    funzionalità in qualsiasi momento.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section>
-        <div class="cta-section">
-            <h2>Pronti a Entrare nel Metaverso?</h2>
-            <p>Discutiamo del vostro progetto e creiamo un mondo virtuale che stupirà i vostri utenti!</p>
-            <div>
-                <a href="mailto:tizianomazzetti@gmail.com" data-email="tizianomazzetti@gmail.com" class="btn btn-primary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Richiedi Consulenza</a>
-            </div>
-        </div>
-    </section>
-
-
-    <footer>
-        <p>&copy; 2025 Tiziano Mazzetti - AI Consultant | <a href="../index.html"
-                style="color: #00d4ff; text-decoration: none;">Torna alla Home</a></p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="skill-anim.js"></script>
-    <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
-    <script type="module" src="skill-particles.js"></script>
+<header class="testata">
+  <a class="nome" href="../index.html">T. Mazzetti</a>
+  <nav aria-label="Sezioni">
+    <a href="../index.html#lavori">Lavori</a>
+    <a href="../index.html#traduzioni">Traduzioni</a>
+    <a href="../index.html#contatti">Contatti</a>
+  </nav>
+</header>
+<main>
+<section class="fascia giallo"><div class="dentro titolo">
+<h1>Stanze virtuali</h1>
+<p>Showroom, aule e spazi per eventi in cui si entra con il visore, ma anche dal telefono o dal computer.</p>
+</div></section>
+<section class="fascia"><div class="dentro casi">
+<article class="caso"><img src="../img/classe-vr.webp" width="955" height="434" alt="L’ingresso della classe virtuale, con vetrate e sedie" loading="lazy"><div><h3>Una classe con più di 100 stanze</h3><p>Ci serviva un posto dove fare lezione e caricare il materiale in tempo reale.</p><p>Ogni stanza è una lezione, ed è collegata alle altre in modo da seguire un percorso. L’abbiamo costruita tutta in poco più di una settimana.</p></div></article>
+<article class="caso"><img src="../img/filiera.webp" width="955" height="434" alt="Il capannone della filiera virtuale, con scatole e scaffali" loading="lazy"><div><h3>La filiera, dalla fabbrica a casa</h3><p>Una stanza VR per mostrare la vita di un prodotto, presentata a una fiera locale di Confindustria.</p><p>Sono quattro ambienti da visitare nell’ordine che si vuole: fabbrica, stoccaggio, vendita e consumatore.</p></div></article>
+<article class="caso"><img src="../img/tech-toner.webp" width="1100" height="510" alt="Il negozio virtuale di Tech &amp; Toner" loading="lazy"><div><h3>Il negozio virtuale di Tech &amp; Toner</h3><p>Un open space con filmati e immagini dei servizi. Chi lo provava con il visore si incuriosiva, e in negozio è entrata più gente.</p></div></article>
+</div></section>
+<section class="fascia nero"><div class="dentro">
+<div class="attacco"><h2>Come si lavora</h2></div>
+<ol class="due">
+<li><h3>L’idea</h3><p>Cosa deve succedere lì dentro e chi ci entra. Preparo una bozza visiva.</p></li>
+<li><h3>La costruzione</h3><p>Modello gli oggetti e l’ambiente, tenendoli leggeri.</p></li>
+<li><h3>Le interazioni</h3><p>Oggetti da usare, schermi, video, collegamenti fra stanze.</p></li>
+<li><h3>La prova</h3><p>La testiamo con persone vere, poi la pubblico su Spatial o su una piattaforma dedicata.</p></li>
+</ol>
+</div></section>
+<section class="fascia"><div class="dentro">
+<div class="attacco"><h2>Domande</h2></div>
+<div class="due">
+<div><h3>Serve per forza un visore?</h3><p>No, si entra anche da browser, telefono e PC. Con un Meta Quest l’effetto è un altro.</p></div>
+<div><h3>Quante persone ci stanno?</h3><p>Di solito 20 o 30 insieme. Per eventi più grandi si può salire, dipende dalla piattaforma.</p></div>
+<div><h3>Quanto ci vuole?</h3><p>Tre o quattro settimane per una stanza semplice, da due a quattro mesi per un progetto complesso.</p></div>
+<div><h3>Si può modificare dopo?</h3><p>Sì, si aggiungono oggetti, eventi e funzioni anche a stanza aperta.</p></div>
+<div><h3>Si possono integrare NFT e pagamenti in cripto?</h3><p>Sì, se servono al progetto: wallet, token e pagamenti su Ethereum, Polygon o altre blockchain.</p></div>
+</div>
+<p class="strumenti">Uso Blender, Spatial, Meta Quest 2 e 3.</p>
+</div></section>
+<section class="fascia giallo contatti"><div class="dentro">
+<h2>Parliamone</h2>
+<a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
+<nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="modellazione-3d.html">Modellazione 3D</a> <a href="ai-applications.html">Strumenti con l’AI</a> <a href="formazione.html">Formazione</a></nav>
+</div></section>
+</main>
+<footer>Tiziano Mazzetti, Roma.</footer>
 </body>
-
-
 </html>

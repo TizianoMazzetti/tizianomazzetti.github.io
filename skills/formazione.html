@@ -1,291 +1,61 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formazione AI & Web3 | Tiziano Mazzetti</title>
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#0d0c0b">
-    <link rel="stylesheet" href="skill-page.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Formazione | Tiziano Mazzetti</title>
+<meta name="description" content="Corsi pratici su visori, realtà virtuale e intelligenza artificiale.">
+<meta name="theme-color" content="#131313">
+<link rel="canonical" href="https://tizianomazzetti.github.io/skills/formazione.html">
+<meta property="og:title" content="Formazione | Tiziano Mazzetti">
+<meta property="og:description" content="Corsi pratici su visori, realtà virtuale e intelligenza artificiale.">
+<meta property="og:image" content="https://tizianomazzetti.github.io/img/anteprima.jpg">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
-    <canvas id="bg-particles"></canvas>
-    <svg class="tech-network" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.9" />
-                <stop offset="50%" style="stop-color:#0096ff;stop-opacity:0.7" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.5" />
-            </linearGradient>
-            <linearGradient id="techGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" style="stop-color:#0096ff;stop-opacity:0.8" />
-                <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.6" />
-            </linearGradient>
-            <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-                <feMerge>
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-            </filter>
-            <filter id="glow-strong">
-                <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
-                <feMerge>
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-            </filter>
-        </defs>
-        
-        <g class="network-orbit">
-            <circle cx="300" cy="300" r="120" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6"/>
-            <circle cx="300" cy="300" r="90" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5"/>
-            <circle cx="300" cy="300" r="60" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4"/>
-            
-            <ellipse cx="300" cy="300" rx="120" ry="40" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="300" cy="300" rx="40" ry="120" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="300" cy="300" rx="100" ry="100" fill="none" stroke="url(#techGrad)" stroke-width="1.5" opacity="0.4" transform="rotate(45 300 300)"/>
-            
-            <circle class="network-node" cx="180" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="420" cy="180" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="460" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="420" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="180" cy="420" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="140" cy="300" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="300" cy="140" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="300" cy="460" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            
-            <line x1="300" y1="300" x2="180" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="420" y2="180" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="460" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="420" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="180" y2="420" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="140" y2="300" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="300" y2="140" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="300" y1="300" x2="300" y2="460" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-        </g>
-        
-        <g class="network-orbit" style="animation-direction: reverse;">
-            <circle cx="1620" cy="540" r="100" fill="none" stroke="url(#techGrad)" stroke-width="3" opacity="0.6"/>
-            <circle cx="1620" cy="540" r="75" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.5"/>
-            <circle cx="1620" cy="540" r="50" fill="none" stroke="url(#techGrad)" stroke-width="2" opacity="0.4"/>
-            
-            <ellipse cx="1620" cy="540" rx="100" ry="35" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            <ellipse cx="1620" cy="540" rx="35" ry="100" fill="none" stroke="url(#techGrad2)" stroke-width="2" opacity="0.5"/>
-            
-            <circle class="network-node" cx="1520" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1720" cy="440" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1760" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1720" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1520" cy="640" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            <circle class="network-node" cx="1480" cy="540" r="12" fill="url(#techGrad)" filter="url(#glow-strong)"/>
-            
-            <line x1="1620" y1="540" x2="1520" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1720" y2="440" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1760" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1720" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1520" y2="640" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-            <line x1="1620" y1="540" x2="1480" y2="540" stroke="url(#techGrad)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
-        </g>
-    </svg>
-
-
-    <header>
-        <nav>
-            <a href="../index.html" class="logo">TM</a>
-            <a href="../index.html" class="back-link"><svg class="ic ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Torna alla Home</a>
-        </nav>
-    </header>
-
-
-    <section class="hero">
-        <div class="hero-content">
-            <svg class="hero-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <defs><linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#00d4ff"/><stop offset="100%" style="stop-color:#0096ff"/></linearGradient></defs>
-                <rect x="50" y="40" width="100" height="120" rx="8" fill="url(#heroGrad)" opacity="0.7"/>
-                <circle cx="100" cy="80" r="15" fill="#00d4ff"/>
-                <rect x="70" y="115" width="60" height="8" rx="4" fill="#0a0e27" opacity="0.5"/>
-            </svg>
-            <h1>Formazione AI & Web3</h1>
-            <p>Percorsi pratici per padroneggiare le nuove tecnologie. Dal Metaverso all'AI Generativa, guido professionisti e aziende nell'adozione degli strumenti del futuro con un approccio giovane e dinamico.</p>
-        </div>
-    </section>
-
-
-    <section id="services">
-        <h2 class="section-title">Cosa Offro</h2>
-        
-        <div class="services-grid">
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="25" fill="#00d4ff" opacity="0.5"/>
-                    <circle cx="50" cy="50" r="15" fill="#00d4ff" opacity="0.7"/>
-                </svg>
-                <h3>Metaverso & Realtà Virtuale</h3>
-                <p>Formazione pratica sull'utilizzo di visori VR e navigazione nel Metaverso. Assistenza nella creazione e gestione di stanze virtuali per meeting ed eventi immersivi.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="30" width="50" height="40" rx="5" fill="#00d4ff" opacity="0.7"/>
-                </svg>
-                <h3>Alfabetizzazione Digitale & AI</h3>
-                <p>Corsi introduttivi per chi parte da zero. Impara a dialogare con le intelligenze artificiali, creare Avatar digitali e utilizzare i nuovi strumenti Web3 nella vita quotidiana.</p>
-            </div>
-
-
-            <div class="service-card">
-                <svg class="service-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="30" width="40" height="50" rx="5" fill="#00d4ff" opacity="0.6"/>
-                </svg>
-                <h3>Supporto Tecnologico</h3>
-                <p>Consulenza per la scelta e l'adozione di dispositivi hardware e software. Aiuto a capire quale tecnologia adottare e come configurarla al meglio.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="process">
-        <h2 class="section-title">Percorsi Formativi</h2>
-        
-        <div class="process-timeline">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h3>Digital Starter (Livello Base)</h3>
-                    <p>Alfabetizzazione digitale completa. Comprendere i concetti base di internet, sicurezza informatica e primi passi con gli strumenti di intelligenza artificiale generativa.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h3>AI & Avatar Creator (Livello Intermedio)</h3>
-                    <p>Workshop pratico sulla creazione di Avatar dotati di intelligenza artificiale. Come personalizzare l'esperienza utente e integrare assistenti virtuali nei propri progetti.</p>
-                </div>
-            </div>
-
-
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h3>Web3 & VR Specialist (Livello Avanzato)</h3>
-                    <p>Utilizzo avanzato di visori per la realtà virtuale. Realizzazione e gestione di stanze virtuali metaversali per scopi lavorativi o ricreativi.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="case-studies">
-        <h2 class="section-title">Esperienze & Progetti</h2>
-        
-        <div class="case-studies">
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/formazione/Training_Visori_Metaverso.png" alt="Training Visori & Metaverso" />
-                </div>
-                <div class="case-content">
-                    <h3>Training Visori & Metaverso</h3>
-                    <div class="problem"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4><p>Nella precedente esperienza, avevamo la necessità di formare utenti all'uso di tecnologie immersive e spazi virtuali.</p></div>
-                    <div class="solution"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4><p>Realizzazione di stanze virtuali e sessioni di formazione pratica per l'utilizzo corretto dei visori.</p></div>
-                    <div class="result"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4><p>Utenti autonomi nella navigazione del Metaverso e nella realizzazione di stanze virtuali.</p></div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/formazione/Sviluppo_Avatar_AI.png" alt="Sviluppo Avatar AI" />
-                </div>
-                <div class="case-content">
-                    <h3>Sviluppo Avatar AI</h3>
-                    <div class="problem"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4><p>Mi sono interessato a questa tecnologia autonomamente ed ho pensato che potesse essere utile guidare altre persone all'utilizzo di questa tecnologia.</p></div>
-                    <div class="solution"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4><p>Studio, ricerca e creazione di Avatar dotati di AI per simulare interazioni umane in ambienti digitali.</p></div>
-                    <div class="result"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4><p>Ho sempre ricevuto riscontri positivi ed alto indice di gradimento sia da parte di chi ho formato come sviluppatore che di chi utilizza il servizio.</p></div>
-                </div>
-            </div>
-
-
-            <div class="case-card">
-                <div class="case-image">
-                    <img src="../assets/formazione/Assistenza_Tech.png" alt="Assistenza Tech & Customer Care" />
-                </div>
-                <div class="case-content">
-                    <h3>Assistenza Tech & Customer Care</h3>
-                    <div class="problem"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2A7 7 0 0 0 8 14.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> Esigenza</h4><p>Supportare clienti nella risoluzione di problemi hardware e software quotidiani.</p></div>
-                    <div class="solution"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L3 18v3h3l6.5-6.5a4 4 0 0 0 5.2-5.2l-2.9 2.9-2.3-2.3 2.9-2.9Z"/></svg> Soluzione</h4><p>Intervento diretto per riparazioni e consulenza per l'acquisto, unendo competenza tecnica a doti comunicative.</p></div>
-                    <div class="result"><h4><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Risultati</h4><p>Fidelizzazione della clientela e risoluzione efficace delle problematiche tecniche.</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="technologies">
-        <h2 class="section-title">Tecnologie Trattate</h2>
-        
-        <div class="tech-stack">
-            <span class="tech-badge">Realtà Virtuale</span>
-            <span class="tech-badge">Spatial</span>
-            <span class="tech-badge">Visori VR</span>
-            <span class="tech-badge">Intelligenza Artificiale</span>
-            <span class="tech-badge">Avatar AI</span>
-            <span class="tech-badge">Modellazione 3D</span>
-            <span class="tech-badge">Hardware Support</span>
-            <span class="tech-badge">Digital Literacy</span>
-            <span class="tech-badge">Public Speaking</span>
-        </div>
-    </section>
-
-
-    <section id="faq">
-        <h2 class="section-title">Domande Frequenti</h2>
-        
-        <div class="faq-container">
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Serve saper programmare per apprendere la base delle IA e del Web3?</h3>
-                <p>Assolutamente no. Il mio approccio è focalizzato sull'utilizzo pratico delle tecnologie e sull'alfabetizzazione digitale.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Organizzi sessioni dimostrative con i visori?</h3>
-                <p>Sì, ho esperienza specifica come formatore nell'uso di dispositivi Web3. Posso organizzare sessioni pratiche per far provare la tecnologia in prima persona.</p>
-            </div>
-
-
-            <div class="faq-item">
-                <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01"/></svg> Ti occupi anche di assistenza tecnica?</h3>
-                <p>Sì, ho un background come tecnico informatico e tecnico di rete junior. Posso supportare sia nella formazione che nella scelta e manutenzione dei dispositivi.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section>
-        <div class="cta-section">
-            <h2>Portiamo l'Innovazione nella Vostra Realtà, anche virtuale!</h2>
-            <div>
-                <a href="mailto:tizianomazzetti@gmail.com" data-email="tizianomazzetti@gmail.com" class="btn btn-primary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Contattami</a>
-            </div>
-        </div>
-    </section>
-
-
-    <footer>
-        <p>&copy; 2025 Tiziano Mazzetti - Tech Enthusiast & AI Trainer | <a href="../index.html" style="color: #00d4ff; text-decoration: none;">Torna alla Home</a></p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="skill-anim.js"></script>
-    <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
-    <script type="module" src="skill-particles.js"></script>
+<header class="testata">
+  <a class="nome" href="../index.html">T. Mazzetti</a>
+  <nav aria-label="Sezioni">
+    <a href="../index.html#lavori">Lavori</a>
+    <a href="../index.html#traduzioni">Traduzioni</a>
+    <a href="../index.html#contatti">Contatti</a>
+  </nav>
+</header>
+<main>
+<section class="fascia giallo"><div class="dentro titolo">
+<h1>Formazione</h1>
+<p>Insegno a usare visori e intelligenza artificiale. Si impara provando, anche partendo da zero.</p>
+</div></section>
+<section class="fascia"><div class="dentro casi">
+<article class="caso"><img src="../img/visori.webp" width="1080" height="608" alt="Due persone provano i visori VR durante una sessione di formazione" loading="lazy"><div><h3>In giro con i visori</h3><p>Ho formato persone all’uso dei visori e degli spazi virtuali con sessioni pratiche. Alla fine si muovevano da sole e costruivano le proprie stanze.</p></div></article>
+<article class="caso"><img src="../img/avatar-studio.webp" width="1100" height="538" alt="Il pannello in cui si caricano i documenti che l’avatar deve conoscere" loading="lazy"><div><h3>Costruire un avatar</h3><p>Ho studiato gli avatar AI per conto mio, poi ho iniziato a insegnare ad altri come farli: dalla voce ai documenti che devono conoscere.</p></div></article>
+<article class="caso senza"><div><h3>Dietro al banco</h3><p>In assistenza ho riparato computer e telefoni e consigliato acquisti. È stata una buona scuola per spiegare la tecnica senza parole difficili.</p></div></article>
+</div></section>
+<section class="fascia nero"><div class="dentro">
+<div class="attacco"><h2>Tre percorsi</h2></div>
+<ol class="due">
+<li><h3>Per chi parte da zero</h3><p>Internet, sicurezza e primi passi con l’AI generativa.</p></li>
+<li><h3>Per chi vuole creare</h3><p>Un laboratorio per costruire un avatar e usarlo nei propri progetti.</p></li>
+<li><h3>Per chi vuole la VR</h3><p>Uso avanzato dei visori, creazione e gestione di stanze virtuali.</p></li>
+</ol>
+</div></section>
+<section class="fascia"><div class="dentro">
+<div class="attacco"><h2>Domande</h2></div>
+<div class="due">
+<div><h3>Devo saper programmare?</h3><p>No.</p></div>
+<div><h3>Si possono provare i visori?</h3><p>Sì, organizzo sessioni in cui li provi di persona.</p></div>
+<div><h3>Fai anche assistenza?</h3><p>Sì, sono tecnico informatico e tecnico di rete junior. Ti aiuto anche a scegliere e configurare i dispositivi.</p></div>
+</div>
+<p class="strumenti">Uso Meta Quest, Spatial, avatar AI e modellazione 3D.</p>
+</div></section>
+<section class="fascia giallo contatti"><div class="dentro">
+<h2>Parliamone</h2>
+<a class="posta" href="mailto:tizianomazzetti@gmail.com">tizianomazzetti<wbr>@gmail.com</a>
+<nav class="altrove" aria-label="Altre pagine"><a href="avatar-ai.html">Avatar AI</a> <a href="ambienti-metaverso.html">Stanze virtuali</a> <a href="modellazione-3d.html">Modellazione 3D</a> <a href="ai-applications.html">Strumenti con l’AI</a></nav>
+</div></section>
+</main>
+<footer>Tiziano Mazzetti, Roma.</footer>
 </body>
 </html>
-
