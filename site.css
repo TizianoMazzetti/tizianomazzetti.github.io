@@ -1,5 +1,6 @@
 @font-face { font-family: Boska; src: url(fonts/boska-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: Boska; src: url(fonts/boska-500i.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: VT323; src: url(fonts/vt323.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Satoshi; src: url(fonts/satoshi-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Satoshi; src: url(fonts/satoshi-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 
@@ -85,7 +86,7 @@ body::before {
 
 .fascia { padding: clamp(52px, 8vw, 104px) var(--lato); }
 .dentro { max-width: 1200px; margin-inline: auto; }
-.attacco p, .lavori p, .copertine p, .elenco p, .servizi p, .chi p, .caso p, .due p, .arena p, .trailer p, .titolo p { color: var(--tenue); }
+.attacco p, .lavori p, .servizi p, .chi p, .caso p, .due p, .arena p, .titolo p { color: var(--tenue); }
 .attacco { display: grid; gap: 14px; margin-bottom: clamp(28px, 4vw, 52px); }
 
 .bottone {
@@ -117,33 +118,42 @@ body::before {
 .riservati { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--riga); }
 
 /* Arena, prima e dopo */
-.arena { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; margin-bottom: clamp(48px, 7vw, 88px); }
-.arena { padding: clamp(18px, 2.4vw, 32px); background: var(--pannello); border: 1px solid var(--riga); border-radius: 24px; }
-.arena .schermo { position: relative; aspect-ratio: 8 / 5; background: #000; border-radius: 10px; overflow: hidden; }
+/* Traduzioni e sviluppo: un vecchio monitor turchese, uguale nei due temi */
+.giochi {
+  --pannello: #06282a; --riga: #17595a; --testo: #d8f3f0; --tenue: #9cc7c4; --turchese: #3fe3dc;
+  color: var(--testo);
+  background: repeating-linear-gradient(rgba(0, 0, 0, .2) 0 1px, transparent 1px 3px), #031b1d;
+  border-block: 1px solid var(--riga);
+}
+.giochi h2, .giochi h3, .giochi h4, .scritta { font-family: VT323, "Courier New", monospace; font-weight: 400; letter-spacing: 0; line-height: 1; margin: 0; }
+.giochi h2 { font-size: clamp(3rem, 8vw, 5.6rem); color: var(--turchese); }
+.giochi h3 { font-size: clamp(2rem, 4vw, 2.6rem); margin: clamp(44px, 6vw, 72px) 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--riga); color: var(--turchese); }
+.giochi h4 { font-size: 1.7rem; }
+.giochi .attacco { margin-bottom: 0; }
+.scaffale { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 20px; }
+.scaffale.quattro { grid-template-columns: repeat(4, 1fr); }
+.scaffale.due-larghi { grid-template-columns: repeat(2, 1fr); }
+.scaffale li { position: relative; display: grid; gap: 8px; align-content: start; }
+.scaffale li > img, .scritta { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--riga); background: #021012; }
+.scritta { display: grid; place-items: center; font-size: clamp(2.2rem, 3.6vw, 3rem); color: var(--turchese); }
+.scaffale h4 { margin-top: 4px; }
+.scaffale h4 a { text-decoration: none; }
+.scaffale h4 a::after { content: ""; position: absolute; inset: 0; }
+.scaffale li:hover > img, .scaffale li:hover > .scritta { border-color: var(--turchese); }
+.giochi :focus-visible { outline-color: #fff; }
+.scaffale li:has(a:focus-visible) { outline: 3px solid #fff; outline-offset: 4px; }
+.scaffale p { font-size: .98rem; line-height: 1.5; color: var(--tenue); }
+.arena { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(20px, 4vw, 52px); align-items: center; margin-bottom: 40px; }
+.arena .schermo { position: relative; aspect-ratio: 8 / 5; background: #000; border: 1px solid var(--riga); }
 .arena .schermo img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .arena .schermo img[hidden] { display: none; }
-.arena .spiega { display: grid; gap: 18px; justify-items: start; }
+.arena .spiega { display: grid; gap: 16px; justify-items: start; }
+.arena h4 { font-size: 2.2rem; }
 .scelta { display: flex; }
-.scelta button {
-  min-height: 48px; padding: 0 20px; font: inherit; font-weight: 700; cursor: pointer;
-  background: none; color: var(--testo); border: 1px solid var(--riga);
-}
-.scelta button:first-child { border-radius: 14px 0 0 14px; }
-.scelta button:last-child { border-radius: 0 14px 14px 0; }
-.scelta button[aria-pressed=true] { background: var(--turchese-pieno); border-color: transparent; color: var(--su-turchese); }
-
-/* Traduzioni */
-.copertine { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 24px; }
-.copertine li { display: grid; gap: 10px; align-content: start; }
-.copertine img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--riga); border-radius: var(--raggio); }
-.elenco { margin-top: 56px; }
-.elenco li { display: grid; grid-template-columns: 15rem 1fr; gap: 6px 32px; padding: 20px 0; border-top: 1px solid var(--riga); }
+.scelta button { min-height: 48px; padding: 0 22px; background: none; color: var(--testo); border: 1px solid var(--riga); font: 1.35rem VT323, "Courier New", monospace; cursor: pointer; }
+.scelta button + button { border-left: 0; }
+.scelta button[aria-pressed=true] { background: var(--turchese); border-color: var(--turchese); color: #031b1d; }
 .nota { margin-top: 32px; color: var(--tenue); }
-
-/* Fallout in Unity */
-.trailer { display: grid; grid-template-columns: 1fr 1.35fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
-.trailer > div { display: grid; gap: 18px; justify-items: start; }
-.trailer img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--riga); border-radius: var(--raggio); }
 
 /* Righe: servizi e percorso */
 .righe li { border-top: 1px solid var(--riga); }
@@ -187,15 +197,19 @@ footer { padding: 24px var(--lato) calc(24px + env(safe-area-inset-bottom, 0px))
   .apertura .bottone { flex: 1; }
   #cervello { order: -1; height: 37svh; min-height: 230px; }
 
-  .lavori, .copertine, .arena, .trailer, .chi, .caso, .due { grid-template-columns: minmax(0, 1fr); }
+  .lavori, .arena, .chi, .caso, .due { grid-template-columns: minmax(0, 1fr); }
   .lavori li, .lavori li.grande { grid-column: auto; }
   .lavori { gap: 36px; }
-  .arena { padding: 12px 12px 20px; }
-  .arena .spiega { padding-inline: 6px; }
-  .trailer > a { order: -1; }
-  .elenco li, .servizi a { grid-template-columns: minmax(0, 1fr); }
+  .servizi a { grid-template-columns: minmax(0, 1fr); }
   .percorso li { grid-template-columns: 6.4rem minmax(0, 1fr); gap: 2px 14px; }
   .scelta, .scelta button { width: 100%; }
+  /* sul telefono ogni serie si scorre di lato, come uno scaffale */
+  .scaffale, .scaffale.quattro {
+    display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity;
+    margin-inline: calc(-1 * var(--lato)); padding: 5px var(--lato) 14px; scroll-padding-inline: var(--lato); scrollbar-width: none;
+  }
+  .scaffale li { flex: 0 0 72%; scroll-snap-align: start; }
+  .scaffale.due-larghi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; overflow: visible; }
   .fascia { padding-block: 44px; }
 }
 @media (max-width: 380px) {
